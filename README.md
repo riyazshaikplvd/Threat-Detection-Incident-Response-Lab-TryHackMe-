@@ -686,22 +686,6 @@ thm-soc-l1-lab/
 └── README.md
 ```
 
----
-
-## 🎤 How to Explain in Interview
-
-> *"I completed TryHackMe's SOC Level 1 Analyst Path,
-> where I analyzed 30+ simulated attack scenarios
-> using Splunk SIEM dashboards.
-> I practiced the full SOC workflow —
-> from receiving an alert, triaging it,
-> investigating logs, mapping to MITRE ATT&CK,
-> and writing incident reports.
-> I handled scenarios like ransomware, phishing,
-> brute force, insider threats, and C2 communication."*
-
----
-
 ## ⚠️ Disclaimer
 
 > All scenarios were simulated inside TryHackMe's
